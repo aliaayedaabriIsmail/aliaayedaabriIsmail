@@ -54,17 +54,6 @@ I believe in the power of continuous learning and sharing knowledge.<br>
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=aliaayedaabriIsmail&show_icons=true&theme=gradient&title_color=F14C38&icon_color=2E86DE)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aliaayedaabriIsmail&layout=compact&theme=gradient&title_color=2E86DE)
-
-</div>
 
 ---
 
